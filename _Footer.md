@@ -1,1 +1,1 @@
-<img src="https://i.imgur.com/ktT6lwM.png" alt="Girl in a jacket" > 
+![Footer](https://i.imgur.com/ktT6lwM.png)
