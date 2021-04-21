@@ -1,1 +1,1 @@
-!(https://i.imgur.com/ktT6lwM.png)
+<img src="https://i.imgur.com/ktT6lwM.png" alt="Girl in a jacket" > 
