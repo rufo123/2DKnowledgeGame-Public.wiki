@@ -1,4 +1,4 @@
-<h1 align="center">Vitajte na GitHub verejnom repozitáry mojej bakalárskej práce.</h1>
+<h1 align="center">Vitajte na GitHub verejnom repozitáru mojej bakalárskej práce.</h1>
 
 <p align="center"><img src="https://i.imgur.com/h2OJuBO.png" alt="Obrázok 1 Záber z Hry"></p>
 
