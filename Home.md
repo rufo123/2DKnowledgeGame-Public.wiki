@@ -6,4 +6,4 @@
 
 <p align="center">Hru si môžete stiahnuť zadarmo tu:</p>
 
-<a href="https://www.booba.tv"><p align="center">DOPLNIŤ</p></a>
+<a href=""><p align="center">DOPLNIŤ</p></a>
