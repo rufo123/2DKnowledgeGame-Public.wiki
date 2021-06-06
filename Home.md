@@ -6,4 +6,4 @@
 
 <p align="center">Hru si môžete stiahnuť zadarmo tu:</p>
 
-<a href="https://drive.google.com/file/d/1LAHzlp0sWCGJOkKUKZ19cH3o7XbGMA3T/view?usp=sharing"><p align="center">Presmerovanie</p></a>
+<a href="https://drive.google.com/drive/folders/1AZuqyX_SR-5WfS5d6oCV1b01Lekx481U?usp=sharing"><p align="center">Presmerovanie</p></a>
